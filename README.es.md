@@ -300,6 +300,8 @@ Modern frameworks and tools for building web applications.
 - **[Angular](https://angular.io)** — Open-source framework for modern single-page applications. Google's comprehensive platform for building scalable web applications with TypeScript.
 - **[Freezed (Flutter)](https://freecodecamp.org/news/how-to-use-freezed-in-flutter)** — Code generation package for Flutter models. Open-source tool for generating data classes and union types in Dart.
 - **[RSelenium + Rvest (R)](https://freecodecamp.org/news/web-scraping-in-r-with-rselenium-and-rvest)** — Web scraping libraries for R programming. Open-source packages for automated web data extraction and browser automation.
+- **[v0](https://v0.app/)** — AI-powered UI component generator by Vercel. Create React components from text descriptions with instant preview and GitHub integration for rapid prototyping.
+- **[AI SDK by Vercel](https://github.com/vercel/ai)** (⭐ 0) — SDK for building Gen UI applications with excellent Next.js/Vercel ecosystem integration. Dramatically accelerates building chat/LLM interfaces with React Server Components and streaming support.
 
 [⬆ Back to Top](#-awesome-repositories-collection-)
 
@@ -336,6 +338,10 @@ Development environments and task automation tools.
 - **[Android Code Studio](https://github.com/AndroidCSOfficial/android-code-studio)** (⭐ 328) — Android IDE for developing full-featured Android apps on Android devices. Complete development environment with Gradle support, terminal, and AI assistant.
 - **[feeddeck](https://github.com/feeddeck/feeddeck)** (⭐ 278) — RSS and social media aggregator inspired by TweetDeck. Self-hosted feed reader with a familiar interface.
 - **[Cursor](https://github.com/getcursor/cursor)** (⭐ 0) — AI-powered code editor built on VS Code. Integrated AI assistant for code generation and refactoring.
+- **[Kilo Code](https://github.com/Kilo-Org/kilocode)** (⭐ 0) — Fast open-source AI agent for VS Code and JetBrains. Provides local/self-managed stack instead of SaaS black box, supporting 400+ AI models with transparent pricing and BYOK (bring your own key) model.
+- **[Tabby](https://github.com/TabbyML/tabby)** (⭐ 0) — Self-hosted AI code assistant. Essential for corporate requirements where code must stay on-premise, preventing data leaks while providing GitHub Copilot-like functionality.
+- **[Camunda](https://github.com/camunda/camunda-bpm-platform)** (⭐ 0) — Powerful workflow orchestration engine for microservices and business processes. Enables explicit modeling of complex workflows instead of "spaghetti of queues and crons" with BPMN support.
+- **[Unleash](https://github.com/Unleash/unleash)** (⭐ 0) — Open-source feature flag management system. Essential for gradual feature rollouts, A/B testing, and feature toggles in production environments.
 - **[ETL Pipeline Builder](https://github.com/ETL-Pipeline-Builder/etl-pipeline-builder)** (⭐ 0) — Low-code visual ETL pipeline constructor. Build data transformation workflows with drag-and-drop interface.
 - **[Flowcraft](https://github.com/flowcraft-io/flowcraft)** (⭐ 0) — Dependency-free automation platform. Simple and lightweight workflow automation without external dependencies.
 - **[Nyno](https://github.com/nyno-org/nyno)** (⭐ 0) — YAML-based workflow automation alternative to n8n. Lightweight workflow engine without cloud dependencies.
@@ -411,10 +417,12 @@ LLM frameworks, AI agents, and machine learning tools.
 - **[LangChain](https://github.com/hwchase17/langchain)** (⭐ 0) — Framework for developing applications powered by language models. Build chatbots, agents, and RAG systems.
 - **[PrivateGPT](https://github.com/imartinez/privateGPT)** (⭐ 0) — Interact with your documents using LLMs without internet. 100% private, no data leaves your execution environment.
 - **[VoltAgent](https://github.com/VoltAgent/volt)** (⭐ 0) — Framework and constructor for AI agent chains. Open-source toolkit for building complex multi-agent systems.
+- **[OpenHands](https://github.com/allenai/open-handy)** (⭐ 0) — Open-source alternative to Devin. AI agent capable of executing complex coding and infrastructure tasks, making it interesting as a foundation for internal "developer robots" with full autonomy.
 - **[Firebase Genkit](https://goo.gle/3WKxg0v)** — Framework for building AI applications with Node.js and Go. Google's open-source toolkit for developing AI-powered features and applications.
 - **[OpenXLA](https://openxla.org)** — Framework for optimizing and compiling ML/AI models. Google's open-source compiler stack for machine learning workloads.
 - **[Oscar](https://g.co/dev/oscar)** — Agent for automated support of OSS projects. Google's AI-powered assistant for open-source project maintenance and issue resolution.
 - **[ChromaDB + Ollama](https://freecodecamp.org/news/build-a-local-rag-app-with-ollama-and-chromadb)** — Vector database for RAG applications with local LLM support. Open-source stack for building retrieval-augmented generation systems.
+- **[Pinecone](https://github.com/pinecone-io/pinecone-client)** (⭐ 0) — Specialized vector store for AI/RAG scenarios, de facto standard for production embedding search. High-performance vector database optimized for similarity search at scale.
 - **[Model Context Protocol (MCP)](https://freecodecamp.org/news/mcp-guide)** — Open-source protocol and server for connecting AI tools. Standardized framework for building AI agent integrations.
 
 [⬆ Back to Top](#-awesome-repositories-collection-)
@@ -482,6 +490,7 @@ Tools for video generation, manipulation, and analysis.
 Professional graphic design tools for creating images, illustrations, and visual content.
 
 - **[Onlook](https://github.com/onlook-dev/onlook)** (⭐ 23.3k) — AI-assisted design tool for visually creating, styling, and editing React UIs with live code synchronization.
+- **[Tempo](https://github.com/tempodotdev/tempo)** (⭐ 0) — Code-first alternative to Figma, developer-oriented. Design and implementation are more closely aligned, reducing gaps between mockups and code with live synchronization.
 - **[figma2xaml](https://github.com/igorageev/figma2xaml)** (⭐ 31) — Figma plugin for converting vector paths to XAML. Enables C# developers to export Figma designs directly to XAML code for WPF, UWP, and .NET MAUI applications.
 - **[GIMP](https://www.gimp.org/)** — Free and open-source image editor. Professional alternative to Photoshop for photo editing, logo creation, and graphic design.
 - **[Inkscape](https://inkscape.org/)** — Professional vector graphics editor. Create scalable logos, illustrations, and print materials with precision.
@@ -608,6 +617,8 @@ Learning resources, courses, and comprehensive guides for developers.
 - **[The Missing Semester](https://github.com/missing-semester/missing-semester)** (⭐ 5.4k) — MIT course about computing tools every developer should know. Shell, vim, git, debugging, and more.
 - **[AWS Zero to Hero](https://github.com/iam-veeramachaneni/aws-devops-zero-to-hero)** (⭐ 0) — Complete DevOps learning materials with examples. Open-source curriculum covering AWS, DevOps practices, and cloud infrastructure.
 - **[Tiny8](https://github.com/heyMP/tiny8)** (⭐ 0) — Educational processor simulator. Open-source tool for learning computer architecture and assembly programming.
+- **[Final Year Project Ideas 2025](https://github.com/DharminJoshi/Final-Year-Project-Ideas-2025)** (⭐ 38) — Curated collection of 100 innovative project ideas for final-year students covering AI, sustainability, health, education, and more. Designed to inspire creativity and real-world problem-solving.
+- **[Server Survival](https://github.com/pshenok/server-survival)** (⭐ 0) — Educational tower defense game for learning cloud architecture. Build infrastructure, handle traffic, and learn scaling concepts through interactive gameplay.
 - **[Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com)** — Program for involving students in open-source development. Free program connecting students with open-source organizations for summer coding projects.
 
 [⬆ Back to Top](#-awesome-repositories-collection-)
@@ -630,13 +641,13 @@ The `theses/` directory contains in-depth research, technical analyses, and comp
 The `projects-ideas/` directory contains curated links to repositories with ideas, templates, and inspiration for work projects and personal side projects:
 
 **Computer Vision & AI:**
-- **[Supervision](./projects-ideas/supervision.md)** — Universal Python framework for computer vision providing reusable building blocks for modern CV projects.
-- **[car-counter](./projects-ideas/car-counter.md)** — Open-source Python tool for automatic vehicle counting in traffic videos using computer vision.
-- **[yolo-training-template](./projects-ideas/yolo-training-template.md)** — Ready-to-use template for training YOLO models on any Kaggle datasets in just a few hours.
-- **[raspberry-pi-5-hailo-8-pothole-detection](./projects-ideas/raspberry-pi-5-hailo-8-pothole-detection.md)** — Automatic pothole detection system running on Raspberry Pi 5 with Hailo-8 AI acceleration.
+- **[Computer Vision Framework: Supervision](./projects-ideas/computer-vision-framework-supervision.md)** — Universal Python framework for computer vision providing reusable building blocks for modern CV projects. Works with any models (YOLO, MMDetection, Transformers) and includes high-level visualization, video processing, dataset management, and built-in object tracking.
+- **[Vehicle Counting with Computer Vision](./projects-ideas/vehicle-counting-computer-vision.md)** — Open-source Python tool for automatic vehicle counting in traffic videos using computer vision. Uses YOLOv8 and SORT algorithm for tracking objects between frames.
+- **[YOLO Training Template for Kaggle Datasets](./projects-ideas/yolo-training-template-kaggle.md)** — Ready-to-use template for training YOLO models on any Kaggle datasets in just a few hours. Includes automatic labeling via GroundingDINO, allowing creation of annotated datasets without manual work.
+- **[Edge AI Pothole Detection on Raspberry Pi 5](./projects-ideas/edge-ai-pothole-detection-raspberry-pi.md)** — Automatic pothole detection, classification and sizing system running on Raspberry Pi 5 with Hailo-8 AI acceleration. Production-ready system for automated road defect detection and reporting.
 
 **Industrial & Engineering:**
-- **[Industrial Automation & SCADA](./projects-ideas/industrial-automation-scada.md)** — Comprehensive collection of tools for SCADA systems, PLC programming, BIM/CAD design, point cloud processing, and engineering AI applications.
+- **[Industrial Automation & SCADA Tools Collection](./projects-ideas/industrial-automation-scada-tools.md)** — Comprehensive collection of tools for SCADA systems, PLC programming, BIM/CAD design, point cloud processing, and engineering AI applications. Includes tools for industrial automation, control systems, and engineering workflows.
 
 ### Contributing Theses
 
@@ -738,6 +749,7 @@ Curated collections of awesome lists covering various topics in software develop
 - **[AITreasureBox](https://github.com/superiorlu/AITreasureBox)** (⭐ 692) — Collection of AI-related tools, frameworks, and resources. Curated treasure trove of artificial intelligence technologies and applications.
 - **[Awesome-Spiking-Neural-Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks)** (⭐ 629) — Curated list of spiking neural network research, tools, and resources. Comprehensive collection for neuromorphic computing and brain-inspired AI.
 - **[fucking-the-book-of-secret-knowledge](https://github.com/Correia-jpv/fucking-the-book-of-secret-knowledge)** (⭐ 252) — Curated list of secret knowledge and hidden gems in tech. Alternative to "The Book of Secret Knowledge" with community contributions.
+- **[awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)** (⭐ 1.5k) — Open-source prompt engineering library with 500+ curated Nano Banana Pro prompts. Includes images, multilingual support, and instant gallery preview for Gemini AI models.
 - **[Open Source Insights](https://goo.gle/4cHkc2v)** — Visual dependency analysis for open-source projects. Google's tool for understanding and visualizing the dependency relationships in open-source ecosystems.
 
 [⬆ Back to Top](#-awesome-repositories-collection-)
