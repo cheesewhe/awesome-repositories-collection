@@ -1,4 +1,6 @@
-# 🏭 Industrial Automation & SCADA Tools
+# 🏭 Industrial Automation & SCADA Tools Collection
+
+> **Выдержка:** Кураторская коллекция open-source инструментов для промышленной автоматизации, SCADA систем, программирования PLC, BIM/CAD дизайна и инженерных приложений. Включает инструменты для систем управления и сбора данных (SCADA), программирования контроллеров (PLC), обработки облаков точек и LiDAR данных, а также AI инструменты специально разработанные для инженерных задач.
 
 Curated collection of open-source tools for industrial automation, SCADA systems, PLC programming, BIM/CAD design, and engineering applications.
 

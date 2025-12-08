@@ -1,4 +1,6 @@
-# Raspberry Pi 5 Hailo-8 Pothole Detection System
+# 🛣️ Edge AI Pothole Detection on Raspberry Pi 5
+
+> **Выдержка:** Система автоматической детекции, классификации и измерения размеров дорожных ям в реальном времени. Использует машинное зрение и модель YOLOv8, ускоренную чипом Hailo-8 для детекции, классификации и оценки размеров ям. Система работает на Raspberry Pi 5 с Hailo AI HAT+ и Raspberry Pi AI Camera. Готовая к продакшену система для автоматического обнаружения дефектов дорожного покрытия с использованием edge AI.
 
 **Repository:** https://github.com/lukekratz/raspberry-pi-5-hailo-8-pothole-detection-system
 
