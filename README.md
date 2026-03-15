@@ -230,6 +230,7 @@ Benchmarking and profiling tools for optimization.
 - **[KDiskMark](https://github.com/JonMagon/KDiskMark)** (⭐ 1.5k) — Disk benchmark tool with GUI for Linux. Measure read/write speeds and I/O performance of storage devices.
 - **[valgrind](https://valgrind.org/)** — Instrumentation framework for building dynamic analysis tools. Detect memory leaks, race conditions, and cache misses.
 - **[perf](https://perf.wiki.kernel.org/)** — Linux profiling tool with performance counters. Analyze CPU cycles, cache misses, and hardware events.
+- **[oracleTrace](https://github.com/KaykCaputo/oracletrace)** — Lightweight Python execution tracer for analyzing runtime call flow and detecting performance regressions between runs.
 
 [⬆ Back to Top](#-awesome-repositories-collection-)
 
