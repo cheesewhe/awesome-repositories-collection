@@ -326,7 +326,7 @@ Development environments and task automation tools.
 - **[Apache APISIX](https://github.com/apache/apisix)** (⭐ 15.8k) — High-performance API gateway for microservices. Production-ready solution with rich plugin ecosystem and enterprise support.
 - **[Omnivore](https://github.com/omnivore-app/omnivore)** (⭐ 15.6k) — Read-it-later service with synchronization. Save articles, newsletters, and documents for later reading across all devices.
 - **[DevPod](https://github.com/loft-sh/devpod)** (⭐ 14.2k) — Client-only tool to create reproducible dev environments. Works with Docker, Kubernetes, and cloud providers.
-- **[DevProjex](https://github.com/Avazbek22/DevProjex)** (⭐ 0) — Cross-platform .NET/Avalonia GUI and CLI for building clean, AI-ready project context with folder trees, file contents, token counting, Smart Ignore, preview, and multi-format export.
+- **[DevProjex](https://github.com/Avazbek22/DevProjex)** (⭐ 8) — Cross-platform .NET/Avalonia GUI and CLI for building clean, AI-ready project context with folder trees, file contents, token counting, Smart Ignore, preview, and multi-format export.
 - **[Taskfile](https://github.com/go-task/task)** (⭐ 14.2k) — Task runner and build tool. Simpler alternative to Make with cross-platform support and YAML configuration.
 - **[Gitpod](https://github.com/gitpod-io/gitpod)** (⭐ 13.5k) — Cloud development environments. Spin up ready-to-code dev environments for any GitHub, GitLab, or Bitbucket project.
 - **[Automatisch](https://github.com/automatisch/automatisch)** (⭐ 13.3k) — Self-hosted Zapier alternative for workflow automation. Connect apps and services without code, fully open-source and privacy-focused.
