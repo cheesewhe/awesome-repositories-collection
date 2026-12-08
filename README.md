@@ -397,6 +397,7 @@ LLM frameworks, AI agents, and machine learning tools.
 - **[Open WebUI](https://github.com/open-webui/open-webui)** (⭐ 115k) — User-friendly web interface for LLMs. Works with Ollama and OpenAI-compatible APIs.
 - **[FlowiseAI](https://github.com/FlowiseAI/Flowise)** (⭐ 46.5k) — Visual LLM workflow builder with drag-and-drop interface. Create AI agents, chatbots, and multi-agent systems without coding.
 - **[Jan](https://github.com/janhq/jan)** (⭐ 39.2k) — Open-source ChatGPT alternative that runs 100% offline. Desktop application for running LLMs locally.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — MIT-licensed desktop workspace for coordinating AI agents across research, writing, and document workflows. Keeps project instructions and reference files together in a shared workspace.
 - **[LocalAI](https://github.com/mudler/LocalAI)** (⭐ 38.2k) — Drop-in replacement for OpenAI API running locally. Use consumer-grade hardware to run LLMs, generate images, and synthesize audio.
 - **[Fabric](https://github.com/danielmiessler/fabric)** (⭐ 34.2k) — Framework for integrating AI into personal workflows. Customizable AI patterns and prompts for everyday tasks.
 - **[gpt-researcher](https://github.com/assafelovic/gpt-researcher)** (⭐ 24.1k) — Autonomous research assistant powered by LLMs. Conducts deep research on any topic and generates comprehensive reports.
